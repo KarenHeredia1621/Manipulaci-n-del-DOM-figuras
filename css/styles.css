@@ -100,3 +100,18 @@ img{
     margin-top: 20px;
     display: block;
 }
+
+#figure.animado{
+  animation: rotacion 2s infinite;
+}
+
+@keyframes rotacion {
+  from{
+    transform: rotate(0deg);
+    background: #F6CFFF;
+  }
+  to{
+    transform: rotate(360deg);
+    background: #721378;
+  }
+}

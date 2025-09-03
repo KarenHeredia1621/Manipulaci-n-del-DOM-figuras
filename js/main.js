@@ -17,6 +17,9 @@ function gif(){
     figura.style.backgroundSize = "cover"
 }
 
+function animation(){
+    figura.classList.add('animado');
+}
 
 
 
@@ -26,7 +29,8 @@ function gif(){
 
 
 document.addEventListener('DOMContentLoaded', function(){
-    document.getElementById('btnCircle').addEventListener('click', circle);
+    document.getElementById('btnCircle').addEventListener('click', circle)
     document.getElementById('btnStar').addEventListener('click', estrella)
-    document.getElementById('btnGif').addEventListener('click', gif);
+    document.getElementById('btnGif').addEventListener('click', gif)
+    document.getElementById('btnAnim').addEventListener('click', animation)
 })
