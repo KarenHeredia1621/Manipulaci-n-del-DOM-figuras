@@ -78,6 +78,18 @@ function eliminar() {
   }
 }
 
+function color(){
+    const colors = document.getElementById("figure");
+    const color = prompt("Agrega el nuevo Color en HEX: ");
+
+  if (color) { 
+    colors.textContent = color; 
+    colors.style.backgroundColor= color;
+  }
+}
+
+
+
 
 
 
@@ -103,6 +115,8 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnChangeParagraph').addEventListener('click', changeParagraph)
     document.getElementById('btnAddParagraph').addEventListener('click', addParagraph)
     document.getElementById('btnRemoveParagraph').addEventListener('click', eliminar)
+    document.getElementById('btnHexColor').addEventListener('click', color)
+   
 
     
 })
