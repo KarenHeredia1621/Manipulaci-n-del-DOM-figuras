@@ -157,6 +157,13 @@ function changeAlt(){
     imagen.setAttribute('alt', text)
 }
 
+function nHref(){
+    const newHref = prompt('Ingresa una nueva URL: ')
+    const link = document.getElementById('mainLink')
+    link.setAttribute('href', newHref)
+}
+
+
 
 
 
@@ -184,7 +191,8 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnChangeImagePrev').addEventListener('click', imagePrev)
     document.getElementById('btnToggleImage').addEventListener('click', toggleImagen)
     document.getElementById('btnChangeAlt').addEventListener('click', changeAlt)
- 
+    document.getElementById('btnChangeLink').addEventListener('click', nHref)
+
 
     
 })
