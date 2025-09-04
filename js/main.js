@@ -131,9 +131,9 @@ function imageNext(){
 }
 
 function imagePrev(){
-    index++
-    if (index >= arregloImagenes.length -1) {
-        index = 0
+    index--
+    if (index < 0 ) {
+        index = arregloImagenes.length -1
     }
 
     imagen.setAttribute('src', arregloImagenes[index])
