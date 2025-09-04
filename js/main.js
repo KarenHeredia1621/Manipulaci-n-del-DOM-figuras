@@ -23,7 +23,7 @@ function animation(){
 
 function moveUp(){
     figura.classList.toggle("top");
-    figura.style.background = "#74D4FF"
+    figura.style.background = "#FFF7B8"
 }
 
 
