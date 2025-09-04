@@ -1,4 +1,12 @@
 const figura = document.getElementById('figure')
+const imagen = document.getElementById('mainImage')
+const arregloImagenes = [
+    'img/imagen.jpg',
+    'img/imagen2.jpg',
+    'img/imagen3.jpg'
+]
+
+let index = 0
 
 
 function circle(){
@@ -113,15 +121,14 @@ function chooseFigure(){
     }
 }
 
+function imageNext(){
+    index++
+    if (index >= arregloImagenes.length) {
+        index = 0
+    }
 
-
-
-
-
-
-
-
-
+    imagen.setAttribute('src', arregloImagenes[index])
+}
 
 
 
@@ -144,7 +151,9 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnRemoveParagraph').addEventListener('click', eliminar)
     document.getElementById('btnHexColor').addEventListener('click', color)
     document.getElementById('btnChooseFigure').addEventListener('click', chooseFigure)
-   
+    document.getElementById('btnChangeImageNext').addEventListener('click', imageNext)
+
+  
 
     
 })
