@@ -169,13 +169,9 @@ function openLink(){
     link.setAttribute('href', 'https://github.com/KarenHeredia1621')
 }
 
-
-
-
-
-
-
-
+function disableLink(){
+    document.getElementById('mainLink').removeAttribute("href");
+}
 
 
 document.addEventListener('DOMContentLoaded', function(){
@@ -199,7 +195,7 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnChangeAlt').addEventListener('click', changeAlt)
     document.getElementById('btnChangeLink').addEventListener('click', nHref)
     document.getElementById('btnOpenLink').addEventListener('click', openLink)
-
+    document.getElementById('btnDisableLink').addEventListener('click', disableLink)
 
     
 })
