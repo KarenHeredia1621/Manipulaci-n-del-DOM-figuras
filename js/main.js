@@ -132,11 +132,24 @@ function imageNext(){
 
 function imagePrev(){
     index++
-    if (index >= arregloImagenes.length) {
+    if (index >= arregloImagenes.length -1) {
         index = 0
     }
-    
+
     imagen.setAttribute('src', arregloImagenes[index])
+}
+
+function toggleImagen(){
+    const estado = imagen.style.display;
+
+    switch(estado){
+        case "none":
+            imagen.style.display = "block"; 
+            break;
+        default:
+            imagen.style.display = "none"; 
+            break;
+    }
 }
 
 
@@ -162,7 +175,7 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnChooseFigure').addEventListener('click', chooseFigure)
     document.getElementById('btnChangeImageNext').addEventListener('click', imageNext)
     document.getElementById('btnChangeImagePrev').addEventListener('click', imagePrev)
-
+    document.getElementById('btnToggleImage').addEventListener('click', toggleImagen)
   
 
     
