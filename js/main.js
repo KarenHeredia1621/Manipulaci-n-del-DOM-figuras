@@ -36,6 +36,11 @@ function moveLeft(){
     figura.style.background = "#B9F8CF"
 }
 
+function moveRight(){
+    figura.classList.toggle('right');
+    figura.style.background = "#A2F4FD"
+}
+
 
 
 
@@ -51,4 +56,5 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnMoveUp').addEventListener('click', moveUp)
     document.getElementById('btnMoveDown').addEventListener('click', moveDown)
     document.getElementById('btnMoveLeft').addEventListener('click', moveLeft)
+    document.getElementById('btnMoveRight').addEventListener('click', moveRight)
 })
