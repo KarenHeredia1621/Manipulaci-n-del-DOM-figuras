@@ -1,6 +1,7 @@
 const figura = document.getElementById('figure')
 
 
+
 function circle(){
     figura.style.borderRadius = "50%"
     figura.style.background = "pink"
@@ -41,6 +42,19 @@ function moveRight(){
     figura.style.background = "#A2F4FD"
 }
 
+function changeTitle(){
+    const mainTitle = document.getElementById('mainTitle')
+    const newTitle = prompt("Escribe el nuevo título")
+
+    if (newTitle) {
+        mainTitle.textContent = newTitle;
+    }
+}
+
+
+
+
+
 
 
 
@@ -57,4 +71,5 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnMoveDown').addEventListener('click', moveDown)
     document.getElementById('btnMoveLeft').addEventListener('click', moveLeft)
     document.getElementById('btnMoveRight').addEventListener('click', moveRight)
+    document.getElementById('btnChangeTitle').addEventListener('click', changeTitle)
 })
