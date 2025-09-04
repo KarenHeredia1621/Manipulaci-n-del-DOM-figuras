@@ -152,6 +152,13 @@ function toggleImagen(){
     }
 }
 
+function changeAlt(){
+    const text = prompt('Ingresa un texto: ')
+    imagen.setAttribute('alt', text)
+}
+
+
+
 
 
 
@@ -176,7 +183,8 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnChangeImageNext').addEventListener('click', imageNext)
     document.getElementById('btnChangeImagePrev').addEventListener('click', imagePrev)
     document.getElementById('btnToggleImage').addEventListener('click', toggleImagen)
-  
+    document.getElementById('btnChangeAlt').addEventListener('click', changeAlt)
+ 
 
     
 })
