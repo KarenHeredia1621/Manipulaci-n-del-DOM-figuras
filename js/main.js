@@ -69,6 +69,18 @@ function addParagraph(){
     }
 }
 
+function eliminar() {
+  const elimina = document.getElementById("extraParagraphs");
+  if (elimina.lastChild) {
+    elimina.removeChild(elimina.lastChild);
+  } else {
+    alert("No hay párrafos para eliminar.");
+  }
+}
+
+
+
+
 
 
 
@@ -90,6 +102,7 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnChangeTitle').addEventListener('click', changeTitle)
     document.getElementById('btnChangeParagraph').addEventListener('click', changeParagraph)
     document.getElementById('btnAddParagraph').addEventListener('click', addParagraph)
+    document.getElementById('btnRemoveParagraph').addEventListener('click', eliminar)
 
     
 })
