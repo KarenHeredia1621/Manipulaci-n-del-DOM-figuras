@@ -60,7 +60,14 @@ function changeParagraph(){
     }
 }
 
+function addParagraph(){
+    const text = document.getElementById('extraParagraphs')
+    const add = prompt("Escribe el texto para el nuevo párrafo")
 
+    if (add) {
+        text.textContent = add;
+    }
+}
 
 
 
@@ -82,5 +89,7 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnMoveRight').addEventListener('click', moveRight)
     document.getElementById('btnChangeTitle').addEventListener('click', changeTitle)
     document.getElementById('btnChangeParagraph').addEventListener('click', changeParagraph)
+    document.getElementById('btnAddParagraph').addEventListener('click', addParagraph)
+
     
 })
