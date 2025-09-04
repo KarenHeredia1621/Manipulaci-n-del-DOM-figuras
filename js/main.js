@@ -21,6 +21,10 @@ function animation(){
     figura.classList.add('animado');
 }
 
+function moveUp(){
+    figura.classList.toggle("top");
+    figura.style.background = "#74D4FF"
+}
 
 
 
@@ -33,4 +37,5 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnStar').addEventListener('click', estrella)
     document.getElementById('btnGif').addEventListener('click', gif)
     document.getElementById('btnAnim').addEventListener('click', animation)
+    document.getElementById('btnMoveUp').addEventListener('click', moveUp)
 })

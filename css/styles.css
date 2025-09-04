@@ -115,3 +115,7 @@ img{
     background: #721378;
   }
 }
+
+#figure.top{
+    transform: translateY(-150px);
+}
