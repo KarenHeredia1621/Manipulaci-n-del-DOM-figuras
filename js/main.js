@@ -130,6 +130,15 @@ function imageNext(){
     imagen.setAttribute('src', arregloImagenes[index])
 }
 
+function imagePrev(){
+    index++
+    if (index >= arregloImagenes.length) {
+        index = 0
+    }
+    
+    imagen.setAttribute('src', arregloImagenes[index])
+}
+
 
 
 
@@ -152,6 +161,7 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnHexColor').addEventListener('click', color)
     document.getElementById('btnChooseFigure').addEventListener('click', chooseFigure)
     document.getElementById('btnChangeImageNext').addEventListener('click', imageNext)
+    document.getElementById('btnChangeImagePrev').addEventListener('click', imagePrev)
 
   
 
