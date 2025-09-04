@@ -163,6 +163,12 @@ function nHref(){
     link.setAttribute('href', newHref)
 }
 
+function openLink(){
+    const link = document.querySelector("a");
+    link.setAttribute('target', '_blanck')
+    link.setAttribute('href', 'https://github.com/KarenHeredia1621')
+}
+
 
 
 
@@ -192,6 +198,7 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnToggleImage').addEventListener('click', toggleImagen)
     document.getElementById('btnChangeAlt').addEventListener('click', changeAlt)
     document.getElementById('btnChangeLink').addEventListener('click', nHref)
+    document.getElementById('btnOpenLink').addEventListener('click', openLink)
 
 
     
