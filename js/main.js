@@ -1,7 +1,6 @@
 const figura = document.getElementById('figure')
 
 
-
 function circle(){
     figura.style.borderRadius = "50%"
     figura.style.background = "pink"
@@ -88,6 +87,34 @@ function color(){
   }
 }
 
+function chooseFigure(){
+    let opcion = prompt("Elige una figura: circulo, estrella o cuadrado");
+
+    switch(opcion){
+        case "circulo":
+            figura.style.borderRadius = "50%"
+            figura.style.clipPath = "none"
+
+            break;
+
+        case "estrella":
+            figura.style.clipPath = "polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)";
+            figura.style.borderRadius = "0"
+
+            break;
+
+        case "cuadrado":
+            figura.style.borderRadius = "0"
+            figura.style.clipPath = "none"
+            break;
+
+        default:
+            alert("Opción no válida. Escribe circulo, estrella o cuadrado.");
+    }
+}
+
+
+
 
 
 
@@ -116,6 +143,7 @@ document.addEventListener('DOMContentLoaded', function(){
     document.getElementById('btnAddParagraph').addEventListener('click', addParagraph)
     document.getElementById('btnRemoveParagraph').addEventListener('click', eliminar)
     document.getElementById('btnHexColor').addEventListener('click', color)
+    document.getElementById('btnChooseFigure').addEventListener('click', chooseFigure)
    
 
     
